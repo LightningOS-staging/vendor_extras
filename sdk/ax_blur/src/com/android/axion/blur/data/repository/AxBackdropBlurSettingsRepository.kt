@@ -13,15 +13,17 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.axion.blur.settings
+package com.android.axion.blur.data.repository
 
 import android.content.Context
 import android.os.Handler
 import android.os.Looper
 import android.os.UserHandle
 import android.provider.Settings
-import com.android.axion.blur.AxBlurConfig
 import com.android.axion.blur.AxBlurProperties
+import com.android.axion.blur.R
+import com.android.axion.blur.model.AxBackdropBlurSettingsSpec
+import com.android.axion.blur.model.AxBackdropBlurSettingsSubscription
 import com.android.axion.kotlin.settings.SettingsFlow
 import com.android.axion.kotlin.settings.SettingsType
 import kotlinx.coroutines.CoroutineScope
@@ -107,7 +109,7 @@ internal class AxBackdropBlurSettingsRepository(
 
     companion object {
         fun maxBlurRadiusPx(context: Context): Float {
-            return AxBlurConfig.getMaxBlurRadiusPx(context)
+            return context.resources.getDimension(R.dimen.ax_backdrop_blur_radius)
         }
 
         private fun currentUserId(): Int {

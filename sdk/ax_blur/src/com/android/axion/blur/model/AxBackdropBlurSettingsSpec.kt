@@ -13,11 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.axion.blur.settings
-
-import com.android.axion.blur.AxBlurConfig
-import kotlin.jvm.JvmOverloads
-import kotlin.jvm.JvmStatic
+package com.android.axion.blur.model
 
 data class AxBackdropBlurSettingsSpec internal constructor(
     internal val enabledKey: String?,
@@ -25,20 +21,19 @@ data class AxBackdropBlurSettingsSpec internal constructor(
     internal val defaultEnabled: Boolean,
     internal val defaultRadiusPx: Float?,
     internal val maxRadiusPx: Float?,
-    internal val radiusInPercent: Boolean,
 ) {
     companion object {
-        private const val KEY_SYSTEM_BLUR_RADIUS_PCT = AxBlurConfig.KEY_SYSTEM_BLUR_RADIUS_PCT
-        private const val KEY_LAUNCHER_BLUR_ENABLED = AxBlurConfig.KEY_LAUNCHER_BLUR_ENABLED
-        private const val KEY_LAUNCHER_BLUR_RADIUS_PCT = AxBlurConfig.KEY_LAUNCHER_BLUR_RADIUS_PCT
-        private const val MAX_LAUNCHER_BLUR_RADIUS_PX = AxBlurConfig.BASE_MAX_BLUR_RADIUS_PX
+        private const val KEY_SYSTEM_BLUR_RADIUS = "system_blur_radius"
+        private const val KEY_LAUNCHER_BLUR_ENABLED = "pulse_launcher_blur_enabled"
+        private const val KEY_LAUNCHER_BLUR_RADIUS = "pulse_launcher_blur_radius"
+        private const val DEFAULT_LAUNCHER_BLUR_RADIUS_PX = 34f
+        private const val MAX_LAUNCHER_BLUR_RADIUS_PX = 100f
         private val SYSTEM = AxBackdropBlurSettingsSpec(
             enabledKey = null,
-            radiusKey = KEY_SYSTEM_BLUR_RADIUS_PCT,
+            radiusKey = KEY_SYSTEM_BLUR_RADIUS,
             defaultEnabled = true,
             defaultRadiusPx = null,
             maxRadiusPx = null,
-            radiusInPercent = true,
         )
 
         @JvmStatic
@@ -49,16 +44,15 @@ data class AxBackdropBlurSettingsSpec internal constructor(
         @JvmStatic
         @JvmOverloads
         fun launcher(
-            defaultRadiusPx: Float = MAX_LAUNCHER_BLUR_RADIUS_PX,
+            defaultRadiusPx: Float = DEFAULT_LAUNCHER_BLUR_RADIUS_PX,
             maxRadiusPx: Float = MAX_LAUNCHER_BLUR_RADIUS_PX,
         ): AxBackdropBlurSettingsSpec {
-            return AxBackdropBlurSettingsSpec(
+            return secure(
                 enabledKey = KEY_LAUNCHER_BLUR_ENABLED,
-                radiusKey = KEY_LAUNCHER_BLUR_RADIUS_PCT,
-                defaultEnabled = true,
+                radiusKey = KEY_LAUNCHER_BLUR_RADIUS,
+                defaultEnabled = false,
                 defaultRadiusPx = defaultRadiusPx,
                 maxRadiusPx = maxRadiusPx,
-                radiusInPercent = true,
             )
         }
 
@@ -76,7 +70,6 @@ data class AxBackdropBlurSettingsSpec internal constructor(
                 defaultEnabled = defaultEnabled,
                 defaultRadiusPx = defaultRadiusPx,
                 maxRadiusPx = maxRadiusPx,
-                radiusInPercent = false,
             )
         }
     }
