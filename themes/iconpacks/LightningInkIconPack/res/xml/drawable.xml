@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LightningOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <item drawable="phone"/>
+    <item drawable="messages"/>
+    <item drawable="contacts"/>
+    <item drawable="camera"/>
+    <item drawable="gallery"/>
+    <item drawable="clock"/>
+    <item drawable="calculator"/>
+    <item drawable="calendar"/>
+    <item drawable="settings"/>
+    <item drawable="files"/>
+    <item drawable="browser"/>
+    <item drawable="music"/>
+    <item drawable="maps"/>
+    <item drawable="weather"/>
+    <item drawable="notes"/>
+    <item drawable="recorder"/>
+    <item drawable="mail"/>
+    <item drawable="video"/>
+    <item drawable="store"/>
+    <item drawable="wallet"/>
+    <item drawable="health"/>
+    <item drawable="fitness"/>
+    <item drawable="compass"/>
+    <item drawable="flashlight"/>
+    <item drawable="radio"/>
+    <item drawable="downloads"/>
+    <item drawable="terminal"/>
+    <item drawable="security"/>
+    <item drawable="cloud"/>
+    <item drawable="translate"/>
+    <item drawable="books"/>
+    <item drawable="podcast"/>
+    <item drawable="tv"/>
+    <item drawable="game"/>
+    <item drawable="news"/>
+    <item drawable="tasks"/>
+    <item drawable="alarm"/>
+    <item drawable="search"/>
+    <item drawable="themes"/>
+    <item drawable="updater"/>
+    <item drawable="scanner"/>
+    <item drawable="keyboard"/>
+    <item drawable="share"/>
+    <item drawable="bin"/>
+</resources>
