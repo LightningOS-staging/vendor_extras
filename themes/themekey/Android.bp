@@ -9,6 +9,9 @@ android_app_import {
     presigned: true,
     preprocessed: true,
     system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
 }
 
 prebuilt_etc {
