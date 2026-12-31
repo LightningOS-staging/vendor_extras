@@ -39,54 +39,14 @@ PRODUCT_PACKAGES += \
     NavbarLightningOrbitSystemUIOverlay \
     NavbarLightningPillSystemUIOverlay \
     NavbarLightningPixelSystemUIOverlay \
-    LightningSignalRoundedOverlay \
-    LightningWifiRoundedOverlay \
-    LightningSignalBlockOverlay \
-    LightningWifiBlockOverlay \
-    LightningSignalNeedleOverlay \
-    LightningWifiNeedleOverlay \
-    LightningSignalChunkOverlay \
-    LightningWifiChunkOverlay \
-    LightningSignalWedgeOverlay \
-    LightningWifiWedgeOverlay \
-    LightningSignalCutWedgeOverlay \
-    LightningWifiCutWedgeOverlay \
-    LightningSignalStairsOverlay \
-    LightningWifiStairsOverlay \
-    LightningSignalLadderOverlay \
-    LightningWifiLadderOverlay \
-    LightningSignalBladesOverlay \
-    LightningWifiBladesOverlay \
-    LightningSignalChevronOverlay \
-    LightningWifiChevronOverlay \
-    LightningSignalDotsOverlay \
-    LightningWifiDotsOverlay \
-    LightningSignalMatrixOverlay \
-    LightningWifiMatrixOverlay \
-    LightningSignalTilesOverlay \
-    LightningWifiTilesOverlay \
-    LightningSignalDiamondsOverlay \
-    LightningWifiDiamondsOverlay \
-    LightningSignalHexOverlay \
-    LightningWifiHexOverlay \
-    LightningSignalOutlineOverlay \
-    LightningWifiOutlineOverlay \
-    LightningSignalRingOverlay \
-    LightningWifiRingOverlay \
-    LightningSignalRadarOverlay \
-    LightningWifiRadarOverlay \
-    LightningSignalWavesOverlay \
-    LightningWifiWavesOverlay \
-    LightningSignalBoltsOverlay \
-    LightningWifiBoltsOverlay \
-    LightningSignalDropsOverlay \
-    LightningWifiDropsOverlay \
-    LightningSignalLeavesOverlay \
-    LightningWifiLeavesOverlay \
-    LightningSignalPeaksOverlay \
-    LightningWifiPeaksOverlay \
-    LightningSignalStackOverlay \
-    LightningWifiStackOverlay \
+    LightningSignalSweepOverlay \
+    LightningSignalBeadsOverlay \
+    LightningSignalGroundOverlay \
+    LightningSignalBoltOverlay \
+    LightningWifiSweepOverlay \
+    LightningWifiBeadsOverlay \
+    LightningWifiGroundOverlay \
+    LightningWifiBoltOverlay \
     LightningBoltIconPack \
     LightningHairlineIconPack \
     LightningDuotoneIconPack \
