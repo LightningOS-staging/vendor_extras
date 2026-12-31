@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+/*
+ * Copyright (C) 2025 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+-->
+<resources>
+    <string name="config_icon_mask" translatable="false">"M50 0L54.35 1.09L57.61 4.35L60.87 7.61L64.13 9.78L68.48 10.87L72.83 9.78L78.26 9.78L82.61 11.96L84.78 15.22L85.87 20.65L85.87 25L86.96 28.26L89.13 31.52L93.48 33.7L96.74 36.96L98.91 41.3L98.91 45.65L95.65 50L93.48 53.26L91.3 57.61L92.39 60.87L93.48 66.3L94.57 70.65L93.48 75L90.22 78.26L85.87 79.35L80.43 80.43L77.17 82.61L75 85.87L72.83 90.22L70.65 94.57L67.39 96.74L63.04 96.74L57.61 95.65L53.26 93.48L50 92.39L46.74 93.48L42.39 95.65L36.96 96.74L32.61 96.74L29.35 94.57L27.17 90.22L25 85.87L22.83 82.61L19.57 80.43L14.13 79.35L9.78 78.26L6.52 75L5.43 70.65L6.52 66.3L7.61 60.87L8.7 57.61L6.52 53.26L4.35 50L1.09 45.65L1.09 41.3L3.26 36.96L6.52 33.7L10.87 31.52L13.04 29.35L14.13 25L14.13 20.65L15.22 15.22L17.39 11.96L21.74 9.78L27.17 9.78L31.52 10.87L35.87 9.78L39.13 7.61L42.39 4.35L45.65 1.09Z"</string>
+    <bool name="config_useRoundIcon">true</bool>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LightningOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="config_icon_mask" translatable="false">"M20 0H56L46 4H80Q100 4 100 24V80Q100 100 80 100H44L54 96H20Q0 96 0 76V20Q0 0 20 0Z"</string>
+    <bool name="config_useRoundIcon">true</bool>
+</resources>
