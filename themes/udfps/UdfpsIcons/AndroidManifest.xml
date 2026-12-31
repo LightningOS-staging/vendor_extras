@@ -15,8 +15,12 @@
  * limitations under the License.
  */
 -->
+<!--
+     SPDX-FileCopyrightText: 2026 LightningOS
+     SPDX-License-Identifier: Apache-2.0
+-->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="org.evolution.udfps.icons"
+    package="org.lightning.udfps.icons"
     android:versionCode="1"
     android:versionName="1.0">
 
