@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2026 LightningOS
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <color name="customColorShadeActive">#ffb1cd</color>
+    <color name="customColorOnShadeActive">#53102e</color>
+    <color name="customColorOnShadeActiveVariant">#53102e</color>
+    <color name="customColorShadeInactive">#3f3044</color>
+    <color name="customColorOnShadeInactive">#fbe9f1</color>
+    <color name="customColorOnShadeInactiveVariant">#c7aabd</color>
+    <color name="customColorShadeDisabled">#312635</color>
+</resources>
