@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LightningOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="17dp"
+    android:height="13.22dp"
+    android:viewportWidth="18"
+    android:viewportHeight="14">
+    <group>
+        <clip-path android:pathData="M0 0H18V14H0ZM11.2 10.4a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0Z" />
+    <path
+        android:pathData="M10 8.6L7.4 11.4H8.9L8 13.8L10.8 10.8H9.3Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M4.61 8.91A6 6 0 0 1 13.39 8.91"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M2.56 7A8.8 8.8 0 0 1 15.44 7"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M0.52 5.09A11.6 11.6 0 0 1 17.48 5.09"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    </group>
+    <path
+        android:pathData="M12.9 8.7l3.4 3.4M16.3 8.7l-3.4 3.4"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round" />
+</vector>
