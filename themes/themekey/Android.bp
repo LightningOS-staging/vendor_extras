@@ -1,0 +1,20 @@
+//
+// SPDX-FileCopyrightText: 2026 LightningOS
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app_import {
+    name: "LightningThemeKey",
+    apk: "LightningThemeKey.apk",
+    presigned: true,
+    preprocessed: true,
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "lightning-theme-key-sysconfig",
+    src: "lightning-theme-key.xml",
+    filename_from_src: true,
+    sub_dir: "sysconfig",
+    system_ext_specific: true,
+}
