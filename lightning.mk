@@ -3,6 +3,7 @@
 #               2017-2024 crDroid Android Project
 #
 # SPDX-FileCopyrightText: Evolution X
+# SPDX-FileCopyrightText: 2026 LightningOS
 # SPDX-License-Identifier: Apache-2.0
 #
 
@@ -223,6 +224,20 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     AndroidBlackThemeOverlay
 
+PRODUCT_PACKAGES += \
+    LightningUiStylePitchAndroidOverlay \
+    LightningUiStyleSorbetAndroidOverlay \
+    LightningUiStyleBeaconAndroidOverlay \
+    LightningUiStyleLinenAndroidOverlay \
+    LightningUiStylePitchSystemUIOverlay \
+    LightningUiStyleSorbetSystemUIOverlay \
+    LightningUiStyleBeaconSystemUIOverlay \
+    LightningUiStyleLinenSystemUIOverlay \
+    LightningUiStylePitchSettingsOverlay \
+    LightningUiStyleSorbetSettingsOverlay \
+    LightningUiStyleBeaconSettingsOverlay \
+    LightningUiStyleLinenSettingsOverlay
+
 # Udfps
 ifeq ($(TARGET_HAS_UDFPS),true)
 PRODUCT_PACKAGES += \
@@ -240,3 +255,5 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PRODUCT_PROPERTIES += \
     persist.sys.ax_emoji_style=android
+
+$(call inherit-product, vendor/extras/themes/lightning_assets.mk)

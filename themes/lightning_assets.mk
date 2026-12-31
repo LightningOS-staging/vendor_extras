@@ -4,6 +4,10 @@
 #
 
 PRODUCT_PACKAGES += \
+    LightningThemeKey \
+    lightning-theme-key-sysconfig
+
+PRODUCT_PACKAGES += \
     IconShapeSurgeOverlay \
     IconShapeTurbineOverlay \
     IconShapeCellOverlay \
